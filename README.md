@@ -509,3 +509,6 @@ Este proyecto fue desarrollado con fines académicos en el contexto del curso IB
 El modelo presenta limitaciones relacionadas con la sensibilidad, la diferenciación entre patologías respiratorias similares, la resolución espacial de las imágenes y la capacidad de generalización frente a otros conjuntos de datos.
 
 Por lo tanto, los resultados deben interpretarse dentro del contexto experimental del proyecto y no constituyen una herramienta validada para el diagnóstico clínico.
+
+## ENLACE A GOOGLE COLAB:
+https://colab.research.google.com/drive/1cpk7_snTTjjoFlICwPeOjgAvMBqGYSi8
