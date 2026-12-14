@@ -33,7 +33,7 @@ El modelo fue entrenado utilizando un subconjunto de la base de datos pediátric
 
 ### Ejecutar en Google Colab
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/USUARIO/REPOSITORIO/blob/entrega-final/main.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/trinidadidiazv-a11y/Grupo-5---IBM2101/blob/main/main.ipynb)
 
 ---
 
